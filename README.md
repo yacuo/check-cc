@@ -136,6 +136,8 @@ pnpm start
 
 [CheckCC](https://checkcc.org) 的检测结果仅基于浏览器本地环境信号进行风险提示，不代表 Claude 或 Anthropic 官方判断。请勿将检测结果作为账号安全、订阅状态或申诉结果的唯一依据。
 
+例如，风险分高并不代表账号已停用。收到停用通知后，可按[官方说明申诉](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)。若已付费的服务因此中断，另行查看[退款流程](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan)。需要整理材料时，可参考[社区提供的账期核对清单](https://github.com/thkbaldpsychologist/claude-survival-kit/blob/main/skills/claude-chargeback/SKILL.md)。
+
 ## 开源协议
 
 本项目基于 MIT 协议开源，Copyright © yacuo / CheckCC。
