@@ -135,6 +135,8 @@ You can deploy this project to Vercel, Cloudflare Pages, Netlify, or your own se
 
 [CheckCC](https://checkcc.org) provides risk hints based on local browser environment signals only. It does not represent official Claude or Anthropic judgments. Do not use the result as the only basis for account safety, subscription status, or appeal decisions.
 
+A high risk score alone does not mean your account has been suspended. If you receive a suspension notice, see [Anthropic’s appeal instructions](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals). If you lost prepaid access, check the [refund process](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan) separately. This optional [community checklist](https://github.com/thkbaldpsychologist/claude-survival-kit/blob/main/skills/claude-chargeback/SKILL.md) helps match receipts to service dates.
+
 ## License
 
 This project is open-sourced under the MIT License. Copyright © yacuo / CheckCC.
